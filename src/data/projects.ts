@@ -32,7 +32,6 @@ export const projects: Project[] = [
     },
     tech: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Docker', 'Postgresql'],
     github: 'https://github.com/kaichiang1991/next14-merchant-system',
-    isPrivate: true,
   },
   {
     title: {
@@ -124,5 +123,6 @@ export const projects: Project[] = [
       en: 'An auto-reply bot for Line groups, built with NestJS and designed with DDD.',
     },
     tech: ['Line Bot', 'NestJS', 'DDD'],
+    github: 'https://github.com/kaichiang1991/badminton-bot',
   },
 ]
