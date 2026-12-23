@@ -32,7 +32,6 @@ export const projects: Project[] = [
     },
     tech: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Docker', 'Postgresql'],
     github: 'https://github.com/kaichiang1991/next14-merchant-system',
-    isPrivate: true,
   },
   {
     title: {
@@ -113,5 +112,17 @@ export const projects: Project[] = [
       en: 'A POS system for a bicycle rental brand',
     },
     tech: ['React', 'TypeScript', 'liff', 'Loopback 4', 'Postgresql'],
+  },
+  {
+    title: {
+      zh: 'Line 群組自動回覆機器人',
+      en: 'Line Group Auto-Reply Bot',
+    },
+    description: {
+      zh: '使用 NestJS 開發的 Line 群組自動回覆機器人，採用 DDD 架構設計。',
+      en: 'An auto-reply bot for Line groups, built with NestJS and designed with DDD.',
+    },
+    tech: ['Line Bot', 'NestJS', 'DDD', 'GCP'],
+    github: 'https://github.com/kaichiang1991/badminton-bot',
   },
 ]
