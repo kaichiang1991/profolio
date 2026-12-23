@@ -10,7 +10,8 @@ const skills = [
   'Tailwind CSS',
   'PostgreSQL',
   'Docker',
-  'Claude Code',
+  'DDD',
+  'TDD',
 ]
 
 export default function Home() {
