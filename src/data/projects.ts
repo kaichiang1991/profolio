@@ -122,7 +122,7 @@ export const projects: Project[] = [
       zh: '使用 NestJS 開發的 Line 群組自動回覆機器人，採用 DDD 架構設計。',
       en: 'An auto-reply bot for Line groups, built with NestJS and designed with DDD.',
     },
-    tech: ['Line Bot', 'NestJS', 'DDD'],
+    tech: ['Line Bot', 'NestJS', 'DDD', 'GCP'],
     github: 'https://github.com/kaichiang1991/badminton-bot',
   },
 ]
