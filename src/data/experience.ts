@@ -109,4 +109,15 @@ export const experiences: Experience[] = [
     type: 'freelance',
     technologies: ['React', 'Next.js', 'TypeScript', 'PostgreSQL'],
   },
+  {
+    company: '緯雲有限公司',
+    title: {
+      zh: '全端工程師',
+      en: 'Fullstack Developer',
+    },
+    start: '2026-03',
+    end: '2026-12',
+    type: 'full-time',
+    technologies: ['TypeScript', 'React', 'Next.js', 'Java'],
+  },
 ]
