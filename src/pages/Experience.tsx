@@ -124,7 +124,7 @@ export default function Experience() {
       </p>
 
       {/* Timeline Container - 小屏幕支援橫向滾動 */}
-      <div className="flex gap-2 md:gap-4 relative overflow-x-auto md:overflow-x-visible pb-4">
+      <div className="flex gap-2 md:gap-4 relative overflow-x-auto md:overflow-x-visible pb-16">
         {/* Year Markers Column */}
         <div
           className="w-12 md:w-20 shrink-0 relative"
