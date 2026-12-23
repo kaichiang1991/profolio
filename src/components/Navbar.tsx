@@ -15,7 +15,11 @@ export default function Navbar() {
   ]
 
   return (
-    <nav className="fixed top-4 left-4 right-4 z-50 mx-auto max-w-6xl bg-white/80 backdrop-blur border border-zinc-200 rounded-full px-6 py-3">
+    <nav
+      className={`fixed top-4 left-4 right-4 z-50 mx-auto max-w-6xl bg-white/80 backdrop-blur border border-zinc-200 px-6 py-3 ${
+        open ? 'rounded-2xl md:rounded-full' : 'rounded-full'
+      }`}
+    >
       <div className="flex items-center justify-between">
         <NavLink
           to="/"
